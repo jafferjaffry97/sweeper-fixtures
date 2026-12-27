@@ -1,7 +1,457 @@
 {
-  "lastUpdated": "2026-12-26T23:23:38.866Z",
+  "lastUpdated": "2026-12-27T02:42:52.836Z",
   "currentStage": "Wild Card",
-  "fixtures": [],
+  "fixtures": [
+    {
+      "id": "401873181",
+      "homeTeamId": "BUF",
+      "homeTeamName": "Buffalo Bills",
+      "homeTeamFlag": "BB",
+      "awayTeamId": "NYJ",
+      "awayTeamName": "New York Jets",
+      "awayTeamFlag": "NY",
+      "kickoffUtc": "2027-01-10T05:00Z",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "minutePlayed": null,
+      "round": "Wild Card",
+      "groupName": null,
+      "homeShootout": null,
+      "awayShootout": null
+    },
+    {
+      "id": "401873174",
+      "homeTeamId": "CIN",
+      "homeTeamName": "Cincinnati Bengals",
+      "homeTeamFlag": "CB",
+      "awayTeamId": "CLE",
+      "awayTeamName": "Cleveland Browns",
+      "awayTeamFlag": "CB",
+      "kickoffUtc": "2027-01-10T05:00Z",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "minutePlayed": null,
+      "round": "Wild Card",
+      "groupName": null,
+      "homeShootout": null,
+      "awayShootout": null
+    },
+    {
+      "id": "401873179",
+      "homeTeamId": "DEN",
+      "homeTeamName": "Denver Broncos",
+      "homeTeamFlag": "DB",
+      "awayTeamId": "LAC",
+      "awayTeamName": "Los Angeles Chargers",
+      "awayTeamFlag": "LA",
+      "kickoffUtc": "2027-01-10T05:00Z",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "minutePlayed": null,
+      "round": "Wild Card",
+      "groupName": null,
+      "homeShootout": null,
+      "awayShootout": null
+    },
+    {
+      "id": "401873176",
+      "homeTeamId": "GB",
+      "homeTeamName": "Green Bay Packers",
+      "homeTeamFlag": "GB",
+      "awayTeamId": "DET",
+      "awayTeamName": "Detroit Lions",
+      "awayTeamFlag": "DL",
+      "kickoffUtc": "2027-01-10T05:00Z",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "minutePlayed": null,
+      "round": "Wild Card",
+      "groupName": null,
+      "homeShootout": null,
+      "awayShootout": null
+    },
+    {
+      "id": "401873177",
+      "homeTeamId": "IND",
+      "homeTeamName": "Indianapolis Colts",
+      "homeTeamFlag": "IC",
+      "awayTeamId": "JAX",
+      "awayTeamName": "Jacksonville Jaguars",
+      "awayTeamFlag": "JJ",
+      "kickoffUtc": "2027-01-10T05:00Z",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "minutePlayed": null,
+      "round": "Wild Card",
+      "groupName": null,
+      "homeShootout": null,
+      "awayShootout": null
+    },
+    {
+      "id": "401873178",
+      "homeTeamId": "KC",
+      "homeTeamName": "Kansas City Chiefs",
+      "homeTeamFlag": "KC",
+      "awayTeamId": "LV",
+      "awayTeamName": "Las Vegas Raiders",
+      "awayTeamFlag": "LV",
+      "kickoffUtc": "2027-01-10T05:00Z",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "minutePlayed": null,
+      "round": "Wild Card",
+      "groupName": null,
+      "homeShootout": null,
+      "awayShootout": null
+    },
+    {
+      "id": "401873185",
+      "homeTeamId": "LAR",
+      "homeTeamName": "Los Angeles Rams",
+      "homeTeamFlag": "LA",
+      "awayTeamId": "SEA",
+      "awayTeamName": "Seattle Seahawks",
+      "awayTeamFlag": "SS",
+      "kickoffUtc": "2027-01-10T05:00Z",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "minutePlayed": null,
+      "round": "Wild Card",
+      "groupName": null,
+      "homeShootout": null,
+      "awayShootout": null
+    },
+    {
+      "id": "401873173",
+      "homeTeamId": "MIN",
+      "homeTeamName": "Minnesota Vikings",
+      "homeTeamFlag": "MV",
+      "awayTeamId": "CHI",
+      "awayTeamName": "Chicago Bears",
+      "awayTeamFlag": "CB",
+      "kickoffUtc": "2027-01-10T05:00Z",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "minutePlayed": null,
+      "round": "Wild Card",
+      "groupName": null,
+      "homeShootout": null,
+      "awayShootout": null
+    },
+    {
+      "id": "401873180",
+      "homeTeamId": "NE",
+      "homeTeamName": "New England Patriots",
+      "homeTeamFlag": "NE",
+      "awayTeamId": "MIA",
+      "awayTeamName": "Miami Dolphins",
+      "awayTeamFlag": "MD",
+      "kickoffUtc": "2027-01-10T05:00Z",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "minutePlayed": null,
+      "round": "Wild Card",
+      "groupName": null,
+      "homeShootout": null,
+      "awayShootout": null
+    },
+    {
+      "id": "401873186",
+      "homeTeamId": "NO",
+      "homeTeamName": "New Orleans Saints",
+      "homeTeamFlag": "NO",
+      "awayTeamId": "TB",
+      "awayTeamName": "Tampa Bay Buccaneers",
+      "awayTeamFlag": "TB",
+      "kickoffUtc": "2027-01-10T05:00Z",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "minutePlayed": null,
+      "round": "Wild Card",
+      "groupName": null,
+      "homeShootout": null,
+      "awayShootout": null
+    },
+    {
+      "id": "401873182",
+      "homeTeamId": "NYG",
+      "homeTeamName": "New York Giants",
+      "homeTeamFlag": "NY",
+      "awayTeamId": "PHI",
+      "awayTeamName": "Philadelphia Eagles",
+      "awayTeamFlag": "PE",
+      "kickoffUtc": "2027-01-10T05:00Z",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "minutePlayed": null,
+      "round": "Wild Card",
+      "groupName": null,
+      "homeShootout": null,
+      "awayShootout": null
+    },
+    {
+      "id": "401873184",
+      "homeTeamId": "ARI",
+      "homeTeamName": "Arizona Cardinals",
+      "homeTeamFlag": "AC",
+      "awayTeamId": "SF",
+      "awayTeamName": "San Francisco 49ers",
+      "awayTeamFlag": "SF",
+      "kickoffUtc": "2027-01-10T05:00Z",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "minutePlayed": null,
+      "round": "Wild Card",
+      "groupName": null,
+      "homeShootout": null,
+      "awayShootout": null
+    },
+    {
+      "id": "401873175",
+      "homeTeamId": "WSH",
+      "homeTeamName": "Washington Commanders",
+      "homeTeamFlag": "WC",
+      "awayTeamId": "DAL",
+      "awayTeamName": "Dallas Cowboys",
+      "awayTeamFlag": "DC",
+      "kickoffUtc": "2027-01-10T05:00Z",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "minutePlayed": null,
+      "round": "Wild Card",
+      "groupName": null,
+      "homeShootout": null,
+      "awayShootout": null
+    },
+    {
+      "id": "401873172",
+      "homeTeamId": "CAR",
+      "homeTeamName": "Carolina Panthers",
+      "homeTeamFlag": "CP",
+      "awayTeamId": "ATL",
+      "awayTeamName": "Atlanta Falcons",
+      "awayTeamFlag": "AF",
+      "kickoffUtc": "2027-01-10T05:00Z",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "minutePlayed": null,
+      "round": "Wild Card",
+      "groupName": null,
+      "homeShootout": null,
+      "awayShootout": null
+    },
+    {
+      "id": "401873183",
+      "homeTeamId": "BAL",
+      "homeTeamName": "Baltimore Ravens",
+      "homeTeamFlag": "BR",
+      "awayTeamId": "PIT",
+      "awayTeamName": "Pittsburgh Steelers",
+      "awayTeamFlag": "PS",
+      "kickoffUtc": "2027-01-10T05:00Z",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "minutePlayed": null,
+      "round": "Wild Card",
+      "groupName": null,
+      "homeShootout": null,
+      "awayShootout": null
+    },
+    {
+      "id": "401873187",
+      "homeTeamId": "HOU",
+      "homeTeamName": "Houston Texans",
+      "homeTeamFlag": "HT",
+      "awayTeamId": "TEN",
+      "awayTeamName": "Tennessee Titans",
+      "awayTeamFlag": "TT",
+      "kickoffUtc": "2027-01-10T05:00Z",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "minutePlayed": null,
+      "round": "Wild Card",
+      "groupName": null,
+      "homeShootout": null,
+      "awayShootout": null
+    }
+  ],
   "eliminatedTeamIds": [],
-  "teams": []
+  "teams": [
+    {
+      "id": "ARI",
+      "name": "Arizona Cardinals",
+      "badge": "AC"
+    },
+    {
+      "id": "ATL",
+      "name": "Atlanta Falcons",
+      "badge": "AF"
+    },
+    {
+      "id": "BAL",
+      "name": "Baltimore Ravens",
+      "badge": "BR"
+    },
+    {
+      "id": "BUF",
+      "name": "Buffalo Bills",
+      "badge": "BB"
+    },
+    {
+      "id": "CAR",
+      "name": "Carolina Panthers",
+      "badge": "CP"
+    },
+    {
+      "id": "CHI",
+      "name": "Chicago Bears",
+      "badge": "CB"
+    },
+    {
+      "id": "CIN",
+      "name": "Cincinnati Bengals",
+      "badge": "CB"
+    },
+    {
+      "id": "CLE",
+      "name": "Cleveland Browns",
+      "badge": "CB"
+    },
+    {
+      "id": "DAL",
+      "name": "Dallas Cowboys",
+      "badge": "DC"
+    },
+    {
+      "id": "DEN",
+      "name": "Denver Broncos",
+      "badge": "DB"
+    },
+    {
+      "id": "DET",
+      "name": "Detroit Lions",
+      "badge": "DL"
+    },
+    {
+      "id": "GB",
+      "name": "Green Bay Packers",
+      "badge": "GB"
+    },
+    {
+      "id": "HOU",
+      "name": "Houston Texans",
+      "badge": "HT"
+    },
+    {
+      "id": "IND",
+      "name": "Indianapolis Colts",
+      "badge": "IC"
+    },
+    {
+      "id": "JAX",
+      "name": "Jacksonville Jaguars",
+      "badge": "JJ"
+    },
+    {
+      "id": "KC",
+      "name": "Kansas City Chiefs",
+      "badge": "KC"
+    },
+    {
+      "id": "LAC",
+      "name": "Los Angeles Chargers",
+      "badge": "LA"
+    },
+    {
+      "id": "LAR",
+      "name": "Los Angeles Rams",
+      "badge": "LA"
+    },
+    {
+      "id": "LV",
+      "name": "Las Vegas Raiders",
+      "badge": "LV"
+    },
+    {
+      "id": "MIA",
+      "name": "Miami Dolphins",
+      "badge": "MD"
+    },
+    {
+      "id": "MIN",
+      "name": "Minnesota Vikings",
+      "badge": "MV"
+    },
+    {
+      "id": "NE",
+      "name": "New England Patriots",
+      "badge": "NE"
+    },
+    {
+      "id": "NO",
+      "name": "New Orleans Saints",
+      "badge": "NO"
+    },
+    {
+      "id": "NYG",
+      "name": "New York Giants",
+      "badge": "NY"
+    },
+    {
+      "id": "NYJ",
+      "name": "New York Jets",
+      "badge": "NY"
+    },
+    {
+      "id": "PHI",
+      "name": "Philadelphia Eagles",
+      "badge": "PE"
+    },
+    {
+      "id": "PIT",
+      "name": "Pittsburgh Steelers",
+      "badge": "PS"
+    },
+    {
+      "id": "SEA",
+      "name": "Seattle Seahawks",
+      "badge": "SS"
+    },
+    {
+      "id": "SF",
+      "name": "San Francisco 49ers",
+      "badge": "SF"
+    },
+    {
+      "id": "TB",
+      "name": "Tampa Bay Buccaneers",
+      "badge": "TB"
+    },
+    {
+      "id": "TEN",
+      "name": "Tennessee Titans",
+      "badge": "TT"
+    },
+    {
+      "id": "WSH",
+      "name": "Washington Commanders",
+      "badge": "WC"
+    }
+  ]
 }
