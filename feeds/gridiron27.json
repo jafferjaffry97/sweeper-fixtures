@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T19:27:11.654Z",
+  "lastUpdated": "2027-01-02T00:52:57.311Z",
   "currentStage": "Wild Card",
   "fixtures": [
     {
@@ -289,6 +289,42 @@
       "groupName": null,
       "homeShootout": null,
       "awayShootout": null
+    },
+    {
+      "id": "401872910",
+      "homeTeamId": "TBD",
+      "homeTeamName": "TBD",
+      "homeTeamFlag": "TB",
+      "awayTeamId": "TBD",
+      "awayTeamName": "TBD",
+      "awayTeamFlag": "TB",
+      "kickoffUtc": "2027-01-16T05:00Z",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "minutePlayed": null,
+      "round": "Wild Card",
+      "groupName": null,
+      "homeShootout": null,
+      "awayShootout": null
+    },
+    {
+      "id": "401872911",
+      "homeTeamId": "TBD",
+      "homeTeamName": "TBD",
+      "homeTeamFlag": "TB",
+      "awayTeamId": "TBD",
+      "awayTeamName": "TBD",
+      "awayTeamFlag": "TB",
+      "kickoffUtc": "2027-01-16T05:00Z",
+      "status": "scheduled",
+      "homeScore": null,
+      "awayScore": null,
+      "minutePlayed": null,
+      "round": "Wild Card",
+      "groupName": null,
+      "homeShootout": null,
+      "awayShootout": null
     }
   ],
   "eliminatedTeamIds": [],
@@ -441,6 +477,11 @@
     {
       "id": "TB",
       "name": "Tampa Bay Buccaneers",
+      "badge": "TB"
+    },
+    {
+      "id": "TBD",
+      "name": "TBD",
       "badge": "TB"
     },
     {
